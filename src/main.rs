@@ -7,7 +7,7 @@ use std::net::SocketAddr;
 async fn main() {
     tracing_subscriber::fmt().with_env_filter("info").init();
 
-    let addr: SocketAddr = "0.0.0.0:3000".parse().expect("invalid address");
+    let addr: SocketAddr = "127.0.0.1:3000".parse().expect("invalid address");
     if let Err(err) = midtrans_rs::run(addr).await {
         eprintln!("server error: {err}");
     }

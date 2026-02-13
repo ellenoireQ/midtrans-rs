@@ -3,8 +3,8 @@
 
 mod greet;
 mod health;
-mod outbound;
+mod status;
 
 pub use greet::greet;
 pub use health::health;
-pub use outbound::outbound_call;
+pub use status::get_transaction_status;

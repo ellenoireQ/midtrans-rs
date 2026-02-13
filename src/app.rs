@@ -9,6 +9,6 @@ pub fn build_router(state: AppState) -> Router {
     Router::new()
         .route("/health", get(routes::health))
         .route("/greet/:name", get(routes::greet))
-        .route("/outbound", get(routes::outbound_call))
+        .route("/outbound", get(routes::get_transaction_status))
         .with_state(state)
 }

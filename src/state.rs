@@ -7,4 +7,5 @@ use reqwest::Client;
 pub struct AppState {
     pub client: Client,
     pub key: String,
+    pub env: String,
 }

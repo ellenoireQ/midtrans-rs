@@ -27,13 +27,7 @@ impl AppState {
     /// # }
     /// ```
     pub async fn get_transaction_status(&self, order_id: &str) -> Result<Value, AppError> {
-        let base_url = if cfg!(feature = "sandbox") {
-            "https://api.sandbox.midtrans.com"
-        } else {
-            "https://api.midtrans.com"
-        };
-
-        let url = format!("{}/v2/{}/status", base_url, order_id);
+        let url = format!("{}/v2/{}/status", self.env, order_id);
         let response = self
             .client
             .get(&url)

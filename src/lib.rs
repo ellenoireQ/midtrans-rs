@@ -4,6 +4,6 @@
 #![allow(non_snake_case)]
 
 pub mod client;
+pub mod environment;
 pub mod error;
-pub mod feature;
 pub mod state;
